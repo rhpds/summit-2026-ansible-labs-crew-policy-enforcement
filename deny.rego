@@ -1,4 +1,4 @@
-package deny_policy
+package aap.deny
 
 import rego.v1
 
