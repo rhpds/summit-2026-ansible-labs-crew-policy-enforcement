@@ -10,7 +10,7 @@
 # normal and does not bother the controller.
 # =============================================================================
 
-package aap.policies
+package aap.extravars
 
 # =============================================================================
 # EDIT THIS SECTION FOR THE LAB (allow-lists)
